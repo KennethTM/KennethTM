@@ -6,13 +6,13 @@ Freshwater biologist (PhD) and data scientist currently trying to tame neural ne
 
 ### Nature
 
-* **[NatureBot](https://huggingface.co/spaces/KennethTM/natur_bot)** – Question-answering chat bot with retrieval augmented generation
-
 * **[RapportKort](https://kennethtm.github.io/rapport-kort/)** - Georeferenced nature and environmental reports using geographic entity extraction and geocoding
 
 #### Freshwater
 
 * **[Lakes of Denmark](https://kennethtm.shinyapps.io/dk_lake_app/)** - Lakes, catchments and predicted water quality and depths for >180k Danish lakes
+
+* **[Catchment delineation](https://huggingface.co/spaces/KennethTM/oplande_for_alle)** - Watershed/catchment delineation made super simple
 
 * **[Sentinel 2 lake imagery](https://kennethtm.shinyapps.io/dk_lake_sentinel2/)** - Sentinel 2 imagery and color indices from select Danish lakes
 
