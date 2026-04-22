@@ -44,8 +44,6 @@ Freshwater biologist (PhD) and data scientist currently trying to tame neural ne
 
 * **[Document Corner Detector](https://huggingface.co/spaces/KennethTM/document_corner_detector)** – Detect corners in document images
 
-* **[Document analysis](https://huggingface.co/spaces/KennethTM/DocDestroyer11000)** – Zero-shot NER from document images
-
 ### Other
 
 * **[JustMTGScan](https://huggingface.co/spaces/KennethTM/just-mtg-scan)** - Instant image recognition of >45k MTG cards
