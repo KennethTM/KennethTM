@@ -1,6 +1,6 @@
 ## Hi!
 
-Freshwater biologist (PhD) and data scientist currently trying to tame neural networks to do a little bit of everything — from crunching satellite imagery and species data to document processing.
+Freshwater biologist (PhD) and data scientist, teaching neural networks to tackle everything from satellite imagery and biodiversity data to advanced document processing.
 
 ## Projects & Apps
 
